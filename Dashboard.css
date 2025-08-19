@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+body{
+    margin: 0;
+    background-color: #0b1a33;
+    color: #fff;
+   padding: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+header button{
+    background-color: #2a9df4;
+    color: #fff;
+    border-radius: 10px;
+    width: 170px;
+    height: 40px;
+    text-align: center;
+    border-top: 5px;
+}
+
+header button:hover{
+    background-color: #1e85d0;
+}
+
+.logo{
+    width: 50px;
+}
+
+h1{
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.balance-card{
+    background-color: #1c2553;
+    padding: 20px;
+    border: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.balance-card h2{
+    margin: 0;
+    font-size: 20px;
+    color: #ccc;
+}
+
+.balance{
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #00ffcc;
+}
+
+.actions{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.actions button{
+    flex: 1;
+    min-width: 100px;
+    background-color: #2a9df4;
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.actions button a{
+    text-decoration: none;
+    color: white;
+}
+
+.actions button:hover{
+    background-color: #1e85d0;
+}
+
+.transaction{
+    background-color: #1c2553;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.transaction h3{
+    margin-bottom: 15px;
+}
+
+.transaction ul{
+    list-style: none;
+    padding: 0;
+}
+
+.transaction li{
+    margin-bottom: 10px;
+    font-size: 30px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #2a3340;
+    padding-bottom: 5px;
+}

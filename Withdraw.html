@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FINOXITY | Dashboard</title>
+        <link rel="stylesheet" href="withdraw.css">
+        <link rel="icon" type="image/x-icon" href="c8c15e55-91bf-41ec-b212-a284ce3633be.jpg">
+    </head>
+    <body>
+       <div class="Deposit-container">
+        <h2>Withdraw funds</h2>
+        <label for="amount">Enter amount(USD)</label>
+        <input type="number" id="amount" placeholder="e.g. 100">
+
+        <label for="method">Select Withdrawal Method</label>
+        <select id="method">
+            <option value="bank">Bank</option>
+            <option value="card">Debi/Credit Card</option>
+            <option value="crypto">Crypto (USDT/ BTC)</option>
+        </select>
+
+        <button onclick="makeDeposit()">Confirm withdraw</button>
+        <p class="message" id="msg"></p>
+       </div>
+    </body>
+</html>

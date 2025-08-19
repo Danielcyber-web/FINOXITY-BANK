@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FINOXITY | Send Money</title>
+        <link rel="stylesheet" href="send money.css">
+        <link rel="icon" type="image/x-icon" href="c8c15e55-91bf-41ec-b212-a284ce3633be.jpg">
+    </head>
+    <body>
+        <div class="send-container">
+           <h2>Send Money</h2>
+
+           <form>
+            <label>SWIFT/BIC Code</label>
+            <input type="text" placeholder="e.g., BOFASAUS3NXXX" required>
+
+            <label>Routing Number</label>
+            <input type="text" placeholder="e.g., 026009593" required>
+
+            <label>Dollar Account Number</label>
+            <input type="text" placeholder="e.g., 1234567890" required>
+
+            <label>Bank Name</label>
+            <select required>
+                <option value="">Select Bank</option>
+                <option>Bank of America</option>
+                <option>JPMorgan Chase</option>
+                <option>Wells Fargo</option>
+                <option>Barclays bank</option>
+                <option>Standard Chatered</option>
+                <option>UBS</option>
+                <option>BNB Paribas</option>
+                <option>Scotibank</option>
+                <option>First Bank of Nigeria (USD Account)</option>
+                <option>GTBank (USD Account)</option>
+                <option>Citibank</option>
+                <option>HSBC</option>
+            </select>
+
+            <label>Amount</label>
+            <input type="number" placeholder="=$0.0" required>
+
+            <label>Descriptional (optional)</label>
+            <input type="text" placeholder="e.g., Rent Payment">
+
+            <button type="submit">Send</button>
+           </form>
+        </div>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FINOXITY | Dashboard</title>
+        <link rel="stylesheet" href="Deposit.css">
+    </head>
+    <body>
+       <div class="Deposit-container">
+        <h2>Deposit funds</h2>
+        <label for="amount">Enter amount(USD)</label>
+        <input type="number" id="amount" placeholder="e.g. 100">
+
+        <label for="method">Select Deposit Method</label>
+        <select id="method">
+            <option value="bank">Bank Transfer</option>
+            <option value="card">Debi/Credit Card</option>
+            <option value="crypto">Crypto (USDT/ BTC)</option>
+        </select>
+
+        <button onclick="makeDeposit()">Confirm Deposit</button>
+        <p class="message" id="msg"></p>
+       </div>
+    </body>
+</html>

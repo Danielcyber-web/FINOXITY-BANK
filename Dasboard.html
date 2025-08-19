@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FINOXITY | Dashboard</title>
+        <link rel="stylesheet" href="Dashboard.css">
+        <link rel="icon" type="image/x-icon" href="c8c15e55-91bf-41ec-b212-a284ce3633be.jpg">
+         <link rel="icon" type="image/x-icon" href="c8c15e55-91bf-41ec-b212-a284ce3633be.jpg">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    </head>
+    <body>
+        <header>
+            <h1>Finoxity Bank</h1>
+            <h2>Welcome Daniel</h1>
+                <button onclick="logout()">Logout</button>
+               <a href="Profile page.html"> <i class="fa-solid fa-circle-user fa-2xl" style="color: #74C0FC;" id="profile"></i></a>
+        </header>
+
+        <main>
+            <section class="balance-card">
+                <h2>Account Balance</h2>
+                <p class="balance">$1,005,130</p>
+            </section>
+
+            <section class="actions">
+                <button><a href="send money.html">Send Money</a></button>
+                <button><a href="Deposit.html">Deposit</a></button>
+                <button><a href="Withdraw.html">Withdraw</a></button>
+            </section>
+
+            <section class="transaction">
+                <h3>Recent Transaction</h3>
+                <ul>
+                    <li>+ $500,000 - Salary Credit</li>
+                    <li>+ $400,000 - Forex</li>
+                    <li>- $100 - Electricity Bill</li>
+                    <li>+ $30 - Received from Dad</li>
+                    <li>- $1,000 - Iphone Purchase</li>
+                    <li>+ $100,000 - Salary Credit</li>
+                    <li>+ $5,070 - Forex</li>
+                    <li>- $100 - Electricity Bill</li>
+                    <li>+ $30 - Received from Dad</li>
+                    <li>- $30 - Airtime</li>
+                    <li>- $3,900 - Business expenses</li>
+                </ul>
+            </section>
+        </main>
+        <script>
+            function logout() {
+                alert("You have been logged out!");
+                window.location.href = "Login.html";
+            }
+        </script>
+    </body>
+</html>

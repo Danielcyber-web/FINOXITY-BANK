@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+}
+
+body{
+    margin: 0;
+    background-color: #0b1a33;
+    color: #fff;
+   padding: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #101b2b;
+}
+
+nav a{
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+.signup-btn{
+    background-color: #2a9df4;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white;
+}
+
+.main{
+    text-align: center;
+    padding: 100px 30px;
+    background: linear-gradient(to right, #0b1a33, #122446);
+}
+
+.main h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.main p{
+    font-size: 30px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.cta-button{
+    padding: 12px 25px;
+    background-color: #2a9df4;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.about{
+    padding: 60px 30px;
+    background-color: #0b1a33;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #081526;
+    font-size: 26px;
+}
+
+.features{
+    display: flex;
+    gap: 340px;
+    flex-wrap: wrap;
+}
+
+
+.feature-box{
+    background-color: #142850;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.3s;
+    
+}
+
+
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.stats div{
+    text-align: center;
+}
+
+.stats h2{
+    font-size: 2rem;
+    color: #00d4ff;
+}
+
+.testimonials{
+    background: #00264d;
+    padding: 50px;
+    text-align: center;
+}
+
+.testimonial-card{
+    background: white;
+    color: #001f3f;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+.feature-box:hover{
+    background-color: #1e3d73;
+    transform: translateY(-5px);
+}
+
+.feature-box h2{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.feature-box h2{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
